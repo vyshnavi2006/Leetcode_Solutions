@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/1470-shuffle-the-array) |
 | [1550-three-consecutive-odds](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/1550-three-consecutive-odds) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1652-defuse-the-bomb](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/1652-defuse-the-bomb) |
 | [1920-build-array-from-permutation](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/1991-find-the-middle-index-in-array) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/0239-sliding-window-maximum) |
 | [0643-maximum-average-subarray-i](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1652-defuse-the-bomb](https://github.com/vyshnavi2006/Leetcode_Solutions/tree/master/1652-defuse-the-bomb) |
 ## Simulation
 |  |
 | ------- |
